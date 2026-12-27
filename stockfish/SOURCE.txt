@@ -1,0 +1,20 @@
+Stockfish.js 19 Lite, single-threaded. Copyright (c) 2026 Chess.com, LLC.
+Stockfish by the Stockfish developers. Port to WASM by Nathan Rugg.
+Лицензия GPLv3. Полный текст находится рядом в файле Copying.txt.
+
+Модуль запускается локально в выделенном Web Worker через протокол UCI.
+Файлы stockfish-19-lite-single.js и stockfish-19-lite-single.wasm скопированы
+без изменений из npm-пакета stockfish 19.0.2. Для повторного копирования
+выполните pnpm install --frozen-lockfile и node scripts/stockfish.mjs из корня проекта.
+
+Исходный код и инструкции для версии v19.0.2
+https://github.com/nmrugg/stockfish.js/tree/v19.0.2
+https://github.com/nmrugg/stockfish.js/archive/refs/tags/v19.0.2.tar.gz
+Нейросеть nn-61e7af4bb97d.nnue
+https://tests.stockfishchess.org/api/nn/nn-61e7af4bb97d.nnue
+
+Для сборки из исходников установите Emscripten 6.0.9 и Node.js, затем выполните
+git clone --branch v19.0.2 --depth 1 https://github.com/nmrugg/stockfish.js.git
+cd stockfish.js
+npm install
+npm run build-single-lite
